@@ -66,6 +66,10 @@ Use a sample user from `tasks-manager.json`:
 |------------------|----------|
 | bhargav@doit.com | 1234 |
 
+## Register
+
+**You could register** by clicking on the Register link on the Login Page. You could register as an author too by checking the relevant checkbox.
+
 ## Notes
 - json-server saves changes back to `tasks-manager.json`. You can Restore the file with `git restore tasks-manager.json` to reset the sample data.
 - This project uses a simulated backend for learning purposes. Passwords in `tasks-manager.json` are sample data only.
