@@ -1,0 +1,30 @@
+
+.card-header
+{
+    background-color: darkblue;
+    color: white;
+}
+.card-body, .card-footer
+{
+    position: relative;
+}
+.statusDisplay
+{
+    position: absolute;
+    top:0;
+    right: 0
+}
+.task-footer-flex, .task-header-flex
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.scroll-container
+{
+    height: 155px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    word-wrap: break-word;
+}
