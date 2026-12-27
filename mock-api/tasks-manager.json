@@ -1,0 +1,145 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Requirements",
+      "introduction": "Task of Procuring Requirements",
+      "description": "What and all to be done, module-wise and daywise tasks breakup.",
+      "status": "completed",
+      "priority": "medium",
+      "dueDate": "03/17/2026",
+      "createdAt": "03/17/2026",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "title": "CRA",
+      "introduction": "Creating New CRA APP",
+      "description": "Run the CRA npx Command. Create folder structure.",
+      "status": "completed",
+      "priority": "high",
+      "dueDate": "03/18/2026",
+      "createdAt": "03/17/2026",
+      "userId": 1
+    },
+    {
+      "id": 3,
+      "title": "Home-Landing.",
+      "introduction": "Home-Landing View.",
+      "description": "Create Home-page with background banner, and Link to all tasks.",
+      "status": "completed",
+      "priority": "medium",
+      "dueDate": "2026-03-18",
+      "createdAt": "2026-03-17",
+      "userId": 1
+    },
+    {
+      "id": 4,
+      "title": "Navbar",
+      "introduction": "Top Navbar with requisite styling",
+      "description": "Bootstrap Navbar with basic navigation.",
+      "status": "in-progress",
+      "priority": "high",
+      "dueDate": "03/19/2026",
+      "createdAt": "03/18/2026",
+      "userId": 1
+    },
+    {
+      "id": 5,
+      "title": "View All List",
+      "introduction": "View Displaying all Tasks",
+      "description": "Route for View All Tasks. On Click of button display the view. Display all tasks view with Bootstrap Grid system.",
+      "status": "completed",
+      "priority": "medium",
+      "dueDate": "2026-03-20",
+      "createdAt": "2026-03-19",
+      "userId": 1
+    },
+    {
+      "id": 6,
+      "title": "Add-Task",
+      "introduction": "Add New Task Form",
+      "description": "Adding new task with form. All the Elements to be covered. toast Confirmation and Navigation to All Tasks View. Adding new task with form. All the Elements to be covered. toast Confirmation and Navigation to All Tasks View. Adding new task with form. All the Elements to be covered. toast Confirmation and Navigation to All Tasks View.Adding new task with form. All the Elements to be covered. toast Confirmation and Navigation to All Tasks View.",
+      "status": "pending",
+      "priority": "medium",
+      "dueDate": "03/21/2026",
+      "createdAt": "03/18/2026",
+      "userId": 1
+    },
+    {
+      "title": "Test Title",
+      "description": "Test Desc",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-03-23",
+      "createdAt": "2026-03-22",
+      "introduction": "Test Intro",
+      "id": 7,
+      "userId": 1
+    },
+    {
+      "title": "P1-T-1",
+      "description": "DESC",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-03-25",
+      "createdAt": "2026-03-24",
+      "userId": 2,
+      "introduction": "P1-T-1-INTRO",
+      "id": 8
+    },
+    {
+      "title": "Modal Extraction.",
+      "introduction": "Modal Extraction Task.",
+      "description": "Extract Modal into a Component",
+      "status": "in-progress",
+      "priority": "medium",
+      "dueDate": "2026-03-25",
+      "createdAt": "2026-03-24",
+      "userId": 1,
+      "id": 9
+    },
+    {
+      "title": "Updating Form",
+      "introduction": "Some Details need to be updated.",
+      "description": "Details Updating.",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-10-26",
+      "createdAt": "2026-10-21",
+      "userId": 1,
+      "id": 10
+    },
+    {
+      "title": "Add Task 2 ",
+      "introduction": "js debug",
+      "description": "only for test",
+      "status": "pending",
+      "priority": "high",
+      "dueDate": "2026-10-21",
+      "createdAt": "2026-10-21",
+      "userId": 2,
+      "id": 11
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Bhargav",
+      "email": "bhargav@doit.com",
+      "password": "1234"
+    },
+    {
+      "name": "Prakash",
+      "email": "prakash@doit.com",
+      "password": "pass",
+      "id": 2
+    },
+    {
+      "name": "Rudra",
+      "email": "rudra@doit.com",
+      "password": "pass",
+      "id": 3
+    }
+  ]
+}

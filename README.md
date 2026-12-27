@@ -1,70 +1,80 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# DoIt - Task Manager
 
-## Available Scripts
+A React task-management application. Logged-in users can create, update, delete and search their tasks, and see a warning on any task that is overdue. A json-server mock REST API serves as the database, so there is no separate backend.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- User login and logout
+- Create, update and delete tasks. Create and Update Task use a modal popup.
+- Each task has a title, introduction, description, status, priority, due date and created date
+- Task cards show all task details and can be reached from the home page
+- Overdue warning on the task card when the due date has passed
+- Search and filter by status, priority and title
+- Notifications for actions and errors using React Toastify
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- React
+- React Router
+- Axios
+- Bootstrap and Bootstrap Icons
+- React Toastify
+- json-server (mock REST API and database)
 
-### `npm test`
+## Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Prerequisites
+- Node.js and npm
 
-### `npm run build`
+### 1. Clone the repository
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+git clone https://github.com/bhargava-sreedhara/doit-task-manager.git
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+cd doit-task-manager
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+npm install
 
-### `npm run eject`
+### 2. Start the mock API (json-server)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The `mock-api` folder contains `tasks-manager.json` with sample data.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+json-server writes every change back to its JSON file. If that file sits inside the React app folder, the development server detects the change and reloads the page. To avoid this, copy the `mock-api` folder to a location **outside** the app folder, for example next to it, and run the API from there:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+cd ../mock-api
+npx json-server tasks-manager.json --port 6001
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The cd ../mock-api line assumes the copy sits next to the project folder.
 
-## Learn More
+To keep the original repository files clean, run the API only from the copy, not from the folder inside the repository.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The API runs at `http://localhost:6001`. The app is configured for this port, so keep it unchanged.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 3. Start the React app
 
-### Code Splitting
+In a second terminal:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+npm start
 
-### Analyzing the Bundle Size
+## Demo Login
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Use a sample user from `tasks-manager.json`:
 
-### Making a Progressive Web App
+| Email / Username | Password |
+|------------------|----------|
+| bhargav@doit.com | 1234 |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Notes
+- json-server saves changes back to `tasks-manager.json`. You can Restore the file with `git restore tasks-manager.json` to reset the sample data.
+- This project uses a simulated backend for learning purposes. Passwords in `tasks-manager.json` are sample data only.
 
-### Advanced Configuration
+## Author
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+**Bhargavarama Sreedhara**
 
-### Deployment
+Full Stack Developer (MERN, Laravel, Angular, MySQL)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## GitHub:
+https://github.com/bhargava-sreedhara
